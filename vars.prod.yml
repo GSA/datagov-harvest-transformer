@@ -2,7 +2,9 @@ app_name: mdtranslator
 space_name: prod
 image_tag: prod
 
-instances: 2
+# one per concurrent harvest task (HARVEST_RUNNER_MAX_TASKS) now that each
+# instance handles a single request at a time
+instances: 5
 
 # New Relic
 new_relic_monitor_mode: false
