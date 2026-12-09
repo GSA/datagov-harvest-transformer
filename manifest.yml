@@ -12,5 +12,8 @@ applications:
     NEW_RELIC_HOST: gov-collector.newrelic.com
     NEW_RELIC_MONITOR_MODE: ((new_relic_monitor_mode))
     NEW_RELIC_CONFIG_FILE: /home/vcap/app/config/newrelic.yml
+    # mdTranslator keeps per-request state in module-level variables, so
+    # concurrent requests in one process can return each other's output
+    RAILS_MAX_THREADS: "1"
   stack: cflinuxfs4
   command: rails server

@@ -3,7 +3,7 @@
 source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby '3.2.10'
+ruby '3.4.13'
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails', branch: 'main'
 gem 'rails', '~> 6.0.6', '>= 6.0.6.1'
@@ -36,6 +36,12 @@ gem 'bootsnap', '>= 1.4.2', require: false
 # fix
 # https://stackoverflow.com/questions/79360526/uninitialized-constant-activesupportloggerthreadsafelevellogger-nameerror
 gem 'concurrent-ruby', '1.3.4'
+
+# Rails 6.0 relies on stdlib gems that are no longer default gems in Ruby 3.4
+gem 'base64'
+gem 'bigdecimal'
+gem 'drb'
+gem 'mutex_m'
 
 # Use Rack CORS for handling Cross-Origin Resource Sharing (CORS), making cross-origin AJAX possible
 # gem 'rack-cors'

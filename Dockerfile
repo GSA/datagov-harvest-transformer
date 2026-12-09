@@ -1,4 +1,4 @@
-FROM ruby:3.2.10-bookworm
+FROM ruby:3.4.13-bookworm
 
 RUN apt-get update -q 
 
