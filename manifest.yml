@@ -4,6 +4,8 @@ applications:
   buildpacks:
       - ruby_buildpack
   memory: 512M
+  services:
+    - logstack-space-drain
   instances: ((instances))
   routes:
     - route: ((app_name))-((space_name)).apps.internal
